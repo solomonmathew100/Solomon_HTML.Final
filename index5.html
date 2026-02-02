@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reg Form</title>
+</head>
+<body>
+
+    <form action="">
+        <fieldset>
+            <legend>Personal Details</legend>
+        <table>
+
+    
+        <tr>
+            <td><label for="first name">First Name</label></td>
+            <td><input type="text" name="first name" id="first name" required ></td>
+        </tr>
+        <tr>
+            <td><label for="sur name">Sur Name</label></td>
+            <td> <input type="text" name="sur name" id="sur name"  ></td>
+        </tr>
+        <tr>
+            <td><label for="mob number">Mobile Number</label></td>
+            <td><input type="tel" name="mob number" id="mob number"></td>
+        </tr>
+        <tr>
+            <td><label for="email">Email</label></td>
+            <td><input type="email" name="email" id="email"></td>
+        </tr>
+        <tr>
+            <td><label for="password">Password</label></td>
+            <td><input type="password" name="password" id="password"></td>
+        </tr>
+        <tr>
+            <td><label for="cpassword">Confirm Password</label></td>
+            <td><input type="password" name="cpassword" id="cpassword"></td>
+        </tr>
+        <tr>
+            <td><label for="dob">DOB</label></td>
+            <td><input type="date" name="dob" id="dob"></td>
+        </tr>
+        <tr>
+            <td><label for="age">AGE</label></td>
+            <td><input type="number" name="age" id="age"></td>
+        </tr>
+        <tr>
+            <td><label for="gender">Gender</label></td>
+            <td><input type="radio" name="gender" id="gender"><label for="">MALE</label>
+                 <input type="radio" name="gender" id="gender"><label for="">FEMALE</label>
+                 <input type="radio" name="gender" id="gender"><label for="">OTHERS</label></td>
+        </tr>
+        <tr>
+            <td><label for="select country">SELECT COUNTRY</label></td>
+            <td><select name="select country" id="select country">
+                <option value="india">INDIA</option>
+                <option value="usa">USA</option>
+                <option value="china">CHINA</option></select></td>
+        </tr>
+        <tr>
+            <td><label for="upload">FILE UPLOAD</label></td>
+            <td><input type="file" name="upload" id="upload"></td>
+        </tr>
+        <tr>
+            <td><input type="reset" name="reset" id="reset"></td>
+        </tr>
+
+    </table>
+
+    </fieldset> 
+    </form>
+
+    <form action="">
+        <fieldset>
+            <table>
+            <tr>
+                <td><label for="select course">Select Course</label></td>
+            </tr>
+            <tr>
+                <td>
+                    <select name="select course" id="select course">
+                        <option value="python">Python</option>
+                        <option value="java">Java</option>
+                        <option value="css">CSS</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td><label for="selection">Delivery Mode</label></td>
+                <td><input type="radio" name="selection" id="selection"><label for="">ONLINE</label>
+                    <input type="radio" name="selection" id="selection"><label for="">OFFLINE</label>
+                </td>
+            </tr>
+            <tr>
+                <td><label for="name">INSTITUTE NAME:</label></td>
+                <td><input type="text" name="name" id="name"></td>
+            </tr>
+            <tr>
+                <td><label for="level">Choose your present Coding Knowledge level:</label></td>
+                <td><input type="range" name="level" id="level"></td>
+            </tr>
+            <tr>
+                <td><label for="comments">Comments</label></td>
+                <td><textarea name="comments" id="comments" rows="5" cols="50"></textarea></td>
+            </tr>
+            </table>
+        </fieldset>
+        <button>Subbmit</button>
+    </form>
+</body>
+</html>
